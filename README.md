@@ -4,7 +4,7 @@
 
 I run D2C operations and supply chain for a pet-care brand, and build the internal software that runs them. Right now that's **Munshi** — the inventory and sales-ops suite my team works in every day.
 
-`Python · Django` `Flutter` `Next.js · TypeScript` `Postgres` `Shopify`
+`Flutter` `Python · Django` `Next.js · TypeScript` `Postgres` `Shopify`
 
 [![Portfolio](https://img.shields.io/badge/nitesharma.github.io-0969da?style=flat-square&labelColor=1f2328&logoColor=ffffff)](https://nitesharma.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0969da?style=flat-square&labelColor=1f2328&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/nitesh-sharma-661451193)
@@ -24,6 +24,13 @@ I run D2C operations and supply chain for a pet-care brand, and build the intern
 ---
 
 ## Selected work
+
+**Mobile apps on Google Play**
+
+| App | What it does | Built with |
+|---|---|---|
+| [**Monkoodog PetCare**](https://play.google.com/store/apps/details?id=com.monkoodog.monkoodog) | Book dog walkers, trainers, boarding, grooming and vets nearby. Pet profiles with vaccination reminders, health chart, owner chat, events and blog. 10K+ installs. | Flutter · Firebase |
+| [**Monkoodog for Business**](https://play.google.com/store/apps/details?id=com.monkoodog.business) | Companion app for groomers, trainers, walkers, boarding and vet clinics: listings, bookings, appointment reminders, training progress and pet health charts. | Flutter · Firebase |
 
 **Operations systems**
 
